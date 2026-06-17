@@ -1,0 +1,10 @@
+Aprendi que el uso responsable de la información en internet es la base fundamental de una ciudadanía digital sana y ética.
+Cuando los usuarios verifican los datos antes de compartirlos, mitigan la propagación de noticias falsas dañinas.
+Esta responsabilidad individual se traduce directamente en una participación ciudadana mucho más consciente y constructiva.
+En el ámbito técnico, este mismo principio de orden, transparencia y control se ve reflejado en herramientas como Git.
+Git nos permite gestionar el trabajo de forma transparente, manteniendo un historial claro de cada aporte realizado.
+Utilizar repositorios públicos promueve una cultura de colaboración abierta y de rendición de cuentas en la comunidad.
+Por lo tanto, existe un vínculo directo entre ser un ciudadano digital responsable y un desarrollador técnico íntegro.
+Ambos roles exigen el uso de metodologías estructuradas para garantizar que el conocimiento compartido sea confiable.
+La organización del trabajo técnico mediante confirmaciones y ramas previene conflictos y asegura un avance limpio.
+Así, la ética en la red y las buenas prácticas en el software colaboran para construir un entorno digital seguro.
